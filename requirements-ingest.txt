@@ -1,0 +1,3 @@
+# Optional dependencies needed only to rebuild data/corpus.json via ingest.py
+PyMuPDF>=1.26,<2
+Pillow>=10,<13

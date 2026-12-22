@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f5f1">
+<title>KLH AskAI — Academic Rules Assistant</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">K<span>✦</span></div><div><strong>KLH AskAI</strong><small>ACADEMIC ASSISTANT</small></div></div>
+  <button id="new-chat" class="new-chat"><span class="plus">＋</span> New conversation</button>
+  <nav aria-label="Explore regulations"><div class="nav-label">EXPLORE REGULATIONS</div>
+    <button class="topic" data-question="What is the minimum attendance requirement for promotion and the semester-end exam?"><span>◷</span> Attendance</button>
+    <button class="topic" data-question="What are the absolute grading ranges and grade points?"><span>▥</span> Grading &amp; CGPA</button>
+    <button class="topic" data-question="What are the regular and summer semester credit limits?"><span>▤</span> Registration</button>
+    <button class="topic" data-question="How are semester-in and semester-end marks split, and what is required to pass?"><span>▧</span> Examinations</button>
+    <button class="topic" data-question="What is the difference between a Minor and Double Major?"><span>◇</span> Degree options</button>
+    <button class="topic" data-question="What are the conditions for a branch transfer?"><span>↔</span> Branch transfer</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="doc-mini"><div class="docicon">PDF</div><div><b>Y25 Academic Regulations</b><small>AI &amp; Data Science</small></div></div><a class="doc-link" href="/document" target="_blank" rel="noopener">View source document ↗</a><div class="privacy"><span>●</span> Local AI · Document-only</div></div>
+</aside>
+<main class="workspace">
+<header class="topbar"><div><strong>Academic regulations</strong><span class="header-sep"> / </span><span class="muted">Y25 B.Tech</span></div><div class="topbar-actions"><div class="provider-switch" role="group" aria-label="Inference provider"><button type="button" class="provider-btn active" data-provider="groq">Online (Groq)</button><button type="button" class="provider-btn" data-provider="ollama">Offline (Ollama)</button></div><button id="health" class="status" title="Click to refresh provider status"><span class="dot"></span><span id="health-text">Checking status…</span></button></div></header>
+<div class="chat-scroll" id="chat-scroll">
+<div id="welcome" class="welcome">
+  <div class="hero-icon"><span>✦</span></div>
+  <p class="kicker">YOUR ACADEMIC RULEBOOK</p>
+  <h1>Clarity on every<br><em>academic rule.</em></h1>
+  <p class="intro">Ask a question about your university's regulations. Get explanations grounded in the official document, with the exact page and section.</p>
+  <div class="section-top"><span>Try a question</span><span class="hint">Select to ask</span></div>
+  <div class="suggestions">
+    <button class="suggestion" data-question="I have 78% attendance because of a medical emergency. Can I write the semester-end exam, what must I do, and will I get attendance marks?"><span class="tile-icon">◷</span><span><b>Attendance &amp; condonation</b><small>Can I write exams with 78% attendance?</small></span><span class="arrow">↗</span></button>
+    <button class="suggestion" data-question="Under absolute grading, what letter grade and grade point does 72% get? When can relative grading be used?"><span class="tile-icon">▥</span><span><b>Check your grade</b><small>What grade does 72% receive?</small></span><span class="arrow">↗</span></button>
+    <button class="suggestion" data-question="What are the conditions for First Class with Distinction, and does taking a supplementary exam affect it?"><span class="tile-icon">✧</span><span><b>Degree distinction</b><small>What are the conditions for distinction?</small></span><span class="arrow">↗</span></button>
+    <button class="suggestion" data-question="Who is eligible for a betterment exam, and how does it affect an Honors degree?"><span class="tile-icon">↗</span><span><b>Betterment exam</b><small>Who can improve their course grade?</small></span><span class="arrow">↗</span></button>
+  </div>
+</div>
+<section id="messages" class="messages" aria-live="polite"></section>
+</div>
+<div class="composer-wrap"><form id="ask-form" class="composer"><label for="question" class="sr">Ask a question</label><textarea id="question" rows="1" maxlength="1500" placeholder="Ask anything about academic regulations…" required></textarea><button id="send" type="submit" aria-label="Send question">↑</button></form><p class="composer-note">Responses use the provided Y25 AI &amp; DS regulations only. Verify important decisions with the cited rule.</p></div>
+</main>
+<aside class="evidence">
+  <div class="panel-head"><span class="panel-icon">▤</span><div><h2>Source evidence</h2><p>Verify answers in the official PDF</p></div><button id="close-evidence" class="mobile-close" aria-label="Close sources">×</button></div>
+  <div class="source-doc"><div class="doc-row"><div class="paper"><i></i><i></i><i></i></div><div><strong>KLH_Document.pdf</strong><small>Y25 · B.Tech AI &amp; DS</small></div></div><div class="doc-stats"><div><b id="page-count">28</b><small>PDF pages</small></div><div><b id="chunk-count">—</b><small>Indexed passages</small></div></div><a href="/document" target="_blank" rel="noopener">Open full document ↗</a></div>
+  <div id="sources" class="source-list"><div class="empty-sources"><div class="empty-symbol">⌕</div><p>Relevant source passages will appear here when you ask a question.</p></div></div>
+  <div class="panel-foot"><span class="green-check">✓</span> Citations resolve to retrieved passages.<br><span>Verify the actual rule before acting.</span></div>
+</aside>
+</div>
+<button id="mobile-sources" class="mobile-source-button">▤ Sources</button>
+<script src="/static/app.js" defer></script>
+</body>
+</html>

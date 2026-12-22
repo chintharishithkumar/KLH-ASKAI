@@ -1,0 +1,10 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+*.tmp.npz

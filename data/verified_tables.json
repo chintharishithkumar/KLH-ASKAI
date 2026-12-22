@@ -1,0 +1,129 @@
+{
+  "sha256": "5de2bb56eb85dc2653788434b2405f3a9461478c99a154ba05c22bba5a69932c",
+  "note": "Full table transcriptions visually checked against the source image; OCR confused O/0, C/P, Greek math symbols. Values below are document data, not question/answer pairs.",
+  "tables": [
+    {
+      "pdf_page": 15,
+      "bbox_top": 163,
+      "rows": [
+        [
+          "Performance",
+          "Letter Grade",
+          "Grade Point",
+          "Percentage of marks"
+        ],
+        [
+          "Outstanding",
+          "O",
+          "10",
+          "90 - 100"
+        ],
+        [
+          "Excellent",
+          "A+",
+          "9",
+          "80 - 89"
+        ],
+        [
+          "Very Good",
+          "A",
+          "8",
+          "70 - 79"
+        ],
+        [
+          "Good",
+          "B+",
+          "7",
+          "60 - 69"
+        ],
+        [
+          "Above Average",
+          "B",
+          "6",
+          "50 - 59"
+        ],
+        [
+          "Average",
+          "C",
+          "5",
+          "46 - 49"
+        ],
+        [
+          "Pass",
+          "P",
+          "4",
+          "40 - 45"
+        ],
+        [
+          "Fail",
+          "F",
+          "0",
+          "0 - 39"
+        ],
+        [
+          "Absent",
+          "AB",
+          "0",
+          "Absent"
+        ]
+      ]
+    },
+    {
+      "pdf_page": 15,
+      "bbox_top": 433,
+      "rows": [
+        [
+          "Letter Grade",
+          "Grade Point",
+          "Grade Calculation"
+        ],
+        [
+          "O",
+          "10",
+          "total marks >= 90% and total marks >= mean + 1.50σ"
+        ],
+        [
+          "A+",
+          "9",
+          "μ+0.50σ <= total marks < μ+1.50σ"
+        ],
+        [
+          "A",
+          "8",
+          "μ <= total marks < μ+0.50σ"
+        ],
+        [
+          "B+",
+          "7",
+          "μ-0.50σ <= total marks < μ"
+        ],
+        [
+          "B",
+          "6",
+          "μ-1.00σ <= total marks < μ-0.50σ"
+        ],
+        [
+          "C",
+          "5",
+          "μ-1.25σ <= total marks < μ-1.00σ"
+        ],
+        [
+          "P",
+          "4",
+          "μ-1.50σ <= total marks < μ-1.25σ or ≥40"
+        ],
+        [
+          "F",
+          "0",
+          "total marks < μ-1.50σ or total marks <=39"
+        ],
+        [
+          "AB",
+          "0",
+          "Absent"
+        ]
+      ],
+      "note": "μ is the mean mark of the class excluding the marks of those students who scored greater than or equal 90 percent and less than or equal 40 percent after rounding the percentages to the next highest integer. σ is the standard deviation of the marks."
+    }
+  ]
+}
